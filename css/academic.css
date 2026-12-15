@@ -22,7 +22,7 @@ p { margin: 0 0 16px; }
 .portrait { display: block; width: 180px; height: 180px; object-fit: cover; object-position: center 55%; }
 .portrait-figure figcaption { margin-top: 8px; font-size: 0.85em; line-height: 1.35; font-style: italic; }
 section { margin-top: 24px; }
-.publications { padding-left: 24px; margin: 0 0 12px; }
+.publications, .writings { padding-left: 24px; margin: 0 0 12px; }
 .publications li { margin-bottom: 10px; }
 .meta { font-size: 0.95em; }
 .entry { margin-bottom: 16px; }
