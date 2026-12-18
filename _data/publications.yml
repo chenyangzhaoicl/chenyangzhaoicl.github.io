@@ -1,12 +1,3 @@
-- id: one-step-smoothability
-  title: "The one-step Shafarevich gap in embedding dimension five"
-  venue: arXiv, 2026 (v2)
-  description: "We resolve the one-step Shafarevich gap in embedding dimension five over an algebraically closed field of characteristic zero. The one-step loci with Hilbert function (1,5,r) lie in the smoothable component for all r other than 3 and 5, which are precisely the generically reduced elementary component cases."
-  arxiv: "2606.22368"
-  image: one-step-smoothability-minimal.svg
-  authors:
-    - Chenyang Zhao
-
 - id: nested-hilbert-scheme
   title: "Deformation Theory and Torus-Fixed Geometry of the Nested Hilbert Scheme of Points"
   note: 'Master’s thesis, supervised by <a href="https://mattbooth.info/">Matt Booth</a>.'

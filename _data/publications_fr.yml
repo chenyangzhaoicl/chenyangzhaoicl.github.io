@@ -1,12 +1,3 @@
-- id: one-step-smoothability
-  title: "The one-step Shafarevich gap in embedding dimension five"
-  venue: arXiv, 2026 (v2)
-  description: "Nous résolvons le problème de Shafarevich pour les lieux one-step en dimension de plongement cinq sur un corps algébriquement clos de caractéristique zéro. Les lieux de fonction de Hilbert (1,5,r) sont contenus dans la composante lissable pour tout r autre que 3 et 5, ces deux cas étant précisément ceux des composantes élémentaires génériquement réduites."
-  arxiv: "2606.22368"
-  image: one-step-smoothability-minimal.svg
-  authors:
-    - Chenyang Zhao
-
 - id: nested-hilbert-scheme
   title: "Deformation Theory and Torus-Fixed Geometry of the Nested Hilbert Scheme of Points"
   note: 'Mémoire de master, sous la direction de <a href="https://mattbooth.info/">Matt Booth</a>.'
